@@ -1,0 +1,76 @@
+Using the Consentra architecture and product vision, generate the complete Phase 1 backend system.
+
+# PHASE 1 FEATURES
+
+Build APIs and services for:
+- authentication
+- user management
+- activities
+- subactivities
+- activity logs
+- reminders
+- sessions
+- analytics
+- streaks
+- dashboard
+
+# Technology Stack
+
+Use:
+- Spring Boot
+- Java
+- PostgreSQL
+- Redis
+- JWT Authentication
+- REST APIs
+
+# Requirements
+
+Generate:
+- scalable backend architecture
+- clean architecture
+- controllers
+- services
+- repositories
+- DTOs
+- entities
+- request validation
+- exception handling
+- JWT authentication
+- refresh tokens
+- role-based authorization
+- API versioning
+- Swagger/OpenAPI
+- logging
+- audit support
+- environment configuration
+- Docker support
+- Redis integration
+- pagination
+- filtering
+- reusable utilities
+
+# Include
+
+- folder structure
+- application.yml
+- environment variables
+- dependency configuration
+- database configuration
+- migration strategy
+- API response standards
+- validation standards
+- production best practices
+
+# APIs
+
+Generate all APIs for:
+- auth
+- users
+- activities
+- reminders
+- sessions
+- analytics
+- dashboard
+
+Generate production-grade code.

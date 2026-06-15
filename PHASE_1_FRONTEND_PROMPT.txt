@@ -1,0 +1,73 @@
+Using the Consentra master system context, generate the complete Phase 1 frontend application.
+
+# PHASE 1 GOAL
+
+Build the MVP frontend for:
+- authentication
+- onboarding
+- dashboard
+- activity management
+- subactivity management
+- reminders
+- activity logging
+- session tracking
+- analytics
+- streaks
+- settings
+
+# Technology Stack
+
+Use:
+- React Native + Expo
+- TypeScript
+- Zustand
+- React Query
+- React Navigation
+- NativeWind or Tamagui
+- React Hook Form
+- Zod
+
+# Requirements
+
+Generate:
+- scalable folder structure
+- reusable components
+- screen architecture
+- navigation setup
+- authentication flow
+- dashboard UI
+- activity CRUD screens
+- reminder screens
+- analytics screens
+- reusable hooks
+- API layer
+- global state management
+- loading states
+- empty states
+- error states
+- offline-ready architecture
+- responsive mobile UI
+- beautiful animations
+- premium design system
+
+# Include
+
+- installation instructions
+- dependency installation
+- folder structure explanation
+- environment configuration
+- reusable component system
+- TypeScript strict typing
+- API integration setup
+- reusable utility functions
+
+# UX Requirements
+
+The UI should feel:
+- premium
+- calm
+- minimal
+- modern
+- emotionally rewarding
+
+Generate production-grade code.

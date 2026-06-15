@@ -1,0 +1,15 @@
+Using the existing Consentra architecture and codebase, implement Phase X features.
+
+Requirements:
+- do not break existing architecture
+- maintain design consistency
+- extend APIs safely
+- extend database safely
+- include migrations
+- maintain scalability
+- follow existing folder structure
+- follow existing design system
+- generate production-grade code
+- maintain backward compatibility
+
+Implement all features defined for this phase.

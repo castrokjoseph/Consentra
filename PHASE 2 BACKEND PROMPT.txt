@@ -1,0 +1,32 @@
+Using the existing Consentra backend architecture, implement Phase 2 backend systems.
+
+# PHASE 2 FEATURES
+
+Build:
+- focus mode APIs
+- wellness APIs
+- hydration tracking
+- productivity analytics
+- calendar integration
+- smart scheduling foundations
+
+Requirements:
+- maintain modular architecture
+- maintain API versioning
+- extend PostgreSQL schema safely
+- include migrations
+- include validation
+- include scheduling systems
+- maintain scalability
+
+Generate:
+- APIs
+- services
+- entities
+- repositories
+- DTOs
+- schedulers
+- integrations
+- analytics systems
+
+Generate production-grade backend code.

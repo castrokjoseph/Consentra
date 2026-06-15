@@ -1,0 +1,26 @@
+Using the existing Consentra frontend and backend architecture, integrate the frontend with backend APIs for Phase X.
+
+Requirements:
+- connect all APIs properly
+- implement React Query integration
+- implement loading states
+- implement optimistic updates
+- implement error handling
+- implement offline synchronization
+- implement authentication flows
+- implement token refresh handling
+- implement retry mechanisms
+- implement typed API contracts
+- implement caching
+- implement pagination
+- implement API utilities
+
+Generate:
+- API clients
+- hooks
+- interceptors
+- integration layers
+- reusable request handlers
+- frontend service architecture
+
+Keep integration production-grade.

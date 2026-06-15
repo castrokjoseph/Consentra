@@ -1,0 +1,48 @@
+Using the Consentra architecture and product vision, generate a complete PostgreSQL production-grade database schema.
+
+Requirements:
+- Use PostgreSQL best practices
+- Use UUID primary keys
+- Include all relationships
+- Include foreign keys
+- Include indexes
+- Include constraints
+- Include timestamps
+- Include soft delete support
+- Include audit columns
+- Include normalization
+- Include scalability optimizations
+- Include JSONB where appropriate
+- Include migration-ready SQL
+- Include CREATE TABLE statements
+- Include indexing strategy
+- Include future scalability considerations
+
+Generate schemas for:
+- users
+- settings
+- activities
+- subactivities
+- activity logs
+- sessions
+- reminders
+- notifications
+- analytics
+- streaks
+- social systems
+- sharing systems
+- AI systems
+- verification systems
+- wearable integrations
+- health integrations
+- reputation systems
+
+Output:
+- full SQL schema
+- relationship explanations
+- indexing strategy
+- partitioning recommendations
+- optimization suggestions
+- migration structure
+
+Make the schema production-grade and scalable for millions of records.

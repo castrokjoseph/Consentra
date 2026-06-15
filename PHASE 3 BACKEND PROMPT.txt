@@ -1,0 +1,22 @@
+Using the existing Consentra backend architecture, implement the social consistency backend systems.
+
+# PHASE 3 FEATURES
+
+Build:
+- social profile APIs
+- sharing APIs
+- badge systems
+- challenge systems
+- follower systems
+- leaderboard systems
+- social analytics
+
+Requirements:
+- scalable social architecture
+- optimized queries
+- caching support
+- API versioning
+- modular services
+- event-ready architecture
+
+Generate production-grade backend systems.

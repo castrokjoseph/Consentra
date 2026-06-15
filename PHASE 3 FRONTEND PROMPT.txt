@@ -1,0 +1,24 @@
+Using the existing Consentra frontend system, implement the complete social consistency layer.
+
+# PHASE 3 FEATURES
+
+Build:
+- public profiles
+- social sharing
+- streak showcase
+- share templates
+- achievement system
+- challenge UI
+- social identity system
+- consistency badges
+
+Requirements:
+- premium social UI
+- visually stunning share cards
+- story export layouts
+- responsive design
+- reusable template architecture
+- social animations
+- challenge systems
+
+Generate production-grade frontend code.

@@ -1,0 +1,33 @@
+Using the existing Consentra frontend architecture, implement Phase 2 features.
+
+# PHASE 2 FEATURES
+
+Add:
+- focus mode
+- Pomodoro system
+- wellness dashboard
+- hydration tracking
+- stretch reminders
+- productivity analytics
+- calendar integration UI
+- personalization improvements
+
+Requirements:
+- maintain architecture consistency
+- reuse existing design system
+- avoid breaking existing flows
+- extend Zustand stores properly
+- extend navigation properly
+- extend analytics cleanly
+- maintain premium UX
+
+Generate:
+- all new screens
+- components
+- state management
+- API integrations
+- animations
+- charts
+- and reusable logic.
+
+Keep the app production-grade.
